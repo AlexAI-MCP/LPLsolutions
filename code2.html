@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LPL AI Solutions - On-Device AI Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- TopAppBar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-white/10">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-white text-3xl">
+                hub
+            </span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">LPL AI Solutions</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-white text-3xl">menu</span>
+</button>
+</div>
+</div>
+<!-- Hero Section -->
+<div class="px-4 pt-12 pb-6">
+<h1 class="text-white tracking-tight text-[32px] font-bold leading-tight text-left pb-3">보안이 핵심일 때, 해답은 온디바이스 AI</h1>
+<p class="text-[#9da6b9] text-base font-normal leading-normal pb-3 pt-1">보안이 중요하거나 대외비성 자료를 AI로 가공, 편집, 생성해야 할 때 필요한 서비스입니다.</p>
+</div>
+<!-- Visual Case Study -->
+<div class="px-4">
+<div class="flex w-full grow @container py-3">
+<div class="w-full gap-2 overflow-hidden @[480px]:gap-2 aspect-[3/2] grid grid-cols-[1fr_1fr]">
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-auto rounded-lg row-span-2" data-alt="Abstract representation of a confidential document before processing." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAwqcFf7eU2-wGCHwppHPabDzc5r7ZP2WSo6v-TA7gFkCIcZSk7xTRUiNJLQ_qbV18phFzlr4v6RQjQp9JOxG3BI_N9-EM1JOhZUFuEe9CIUXTa9PC-2iRG7do8fVEpAY82LJnjmARg-oEtL2L36-2I3JIeyIJhQ9vqfada_mk8-1_aFwgz2CY1ng30GSFGTLh6mvXjSFza2PrkrL19w32X_1zrFcxPPEAzbpgBJUMjyNMrTcqnNUud6vLJ8k39CZ9qE8oaFVbfOyE"); filter: blur(4px) grayscale(100%);'></div>
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-auto rounded-lg col-span-1 row-span-2 flex items-center justify-center bg-black/30" data-alt="Abstract graphic representing secure on-device AI processing.">
+<span class="material-symbols-outlined text-white text-6xl opacity-80">
+                        verified_user
+                    </span>
+</div>
+</div>
+</div>
+<p class="text-[#9da6b9] text-sm font-normal leading-normal pb-3 pt-1 text-center">대외비 문서 처리 예시</p>
+</div>
+<!-- Service Information Cards -->
+<div class="flex flex-col gap-4 px-4 py-8">
+<!-- Card 1: Quote Solution -->
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6">
+<div class="flex items-center gap-4">
+<div class="flex size-12 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-3xl">calculate</span>
+</div>
+<h3 class="flex-1 text-lg font-bold text-white">온디바이스 AI 견적 솔루션</h3>
+</div>
+<p class="text-base text-[#9da6b9]">빠르고 안전한 내부 견적 산출을 위한 최적의 솔루션입니다.</p>
+</div>
+<!-- Card 2: Contract Service -->
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6">
+<div class="flex items-center gap-4">
+<div class="flex size-12 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-3xl">gavel</span>
+</div>
+<h3 class="flex-1 text-lg font-bold text-white">온디바이스 AI 계약문서 서비스</h3>
+</div>
+<p class="text-base text-[#9da6b9]">법률 문서의 안전한 분석 및 생성을 지원하여 리스크를 최소화합니다.</p>
+</div>
+<!-- Card 3: Custom Development -->
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6">
+<div class="flex items-center gap-4">
+<div class="flex size-12 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-3xl">memory</span>
+</div>
+<h3 class="flex-1 text-lg font-bold text-white">피지컬 AI 전용 솔루션 개발</h3>
+</div>
+<p class="text-base text-[#9da6b9]">특정 하드웨어와 보안 요구사항에 맞춘 커스텀 AI 솔루션을 개발합니다.</p>
+</div>
+</div>
+<!-- Call-to-Action (CTA) Button -->
+<div class="px-4 py-6">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 bg-primary text-white gap-2 text-lg font-bold leading-normal tracking-[0.015em]">
+            견적 문의하기
+        </button>
+</div>
+<!-- Footer -->
+<footer class="mt-8 border-t border-white/10 px-4 py-8">
+<div class="flex flex-col items-center gap-4 text-center">
+<h4 class="text-base font-semibold text-white">LPL AI Solutions</h4>
+<div class="flex gap-6 text-sm text-[#9da6b9]">
+<a class="hover:text-white" href="#">회사 정보</a>
+<a class="hover:text-white" href="#">연락처</a>
+<a class="hover:text-white" href="#">개인정보처리방침</a>
+</div>
+<p class="text-xs text-[#9da6b9]/70">© 2024 LPL AI Solutions Inc. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</body></html>

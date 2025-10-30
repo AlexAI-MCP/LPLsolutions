@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LPL AI Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#007AFF",
+                        "background-light": "#F5F5F7",
+                        "background-dark": "#1D1D1F",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-background-dark dark:text-background-light">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4 max-w-7xl mx-auto">
+<div class="flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-3xl">hub</span>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-tight flex-1 ml-2">LPL AI Solutions</h2>
+<nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+<a class="hover:text-primary transition-colors" href="#">솔루션</a>
+<a class="hover:text-primary transition-colors" href="#">기술</a>
+<a class="hover:text-primary transition-colors" href="#">사례 연구</a>
+</nav>
+<div class="flex w-auto items-center justify-end flex-1 md:flex-initial">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide">
+<span class="truncate">문의하기</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- HeroSection -->
+<section class="@container">
+<div class="px-4 pt-10 pb-16 md:pt-20 md:pb-24">
+<div class="flex min-h-[60vh] md:min-h-[75vh] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4 text-center" data-alt="Dynamic image of an advanced humanoid robot interacting with a digital interface." style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB853Foef-iwQVmnL9bHqude_7z0xJDw0FGwA3jbu4jytEkG8PAsg5oWBAAvzGt2vGuau-gbA72N5bAM7OOhG1Wi41PwhAnD8i4fP0yOneX5Fgth-MJ4MRSOFki55zfVN6LZwPaFKEbI7eG5iB6VKC_27zZHJ8ou3qmYYTa8VX8p0fWl_HnSVso116csrz_cbIceeKEdg7KBHFnUiv2tSxKsHpkQ-uuCb6dhx-GlIcFuB9TvPOTWfKjkZ2tIVPK3SAR33QOR2WMdmg");'>
+<div class="flex flex-col gap-4">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                로봇의 잠재력을 깨우는 AI, LPL이 함께합니다.
+                            </h1>
+<h2 class="text-white/90 text-base font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal max-w-2xl mx-auto">
+                                휴머노이드, 산업 로봇, 로봇개를 위한 맞춤형 AI 솔루션으로 비즈니스의 미래를 설계하세요.
+                            </h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-6 @[480px]:h-12 @[480px]:px-8 bg-primary text-white text-base font-bold leading-normal tracking-wide @[480px]:text-lg @[480px]:font-bold @[480px]:leading-normal">
+<span class="truncate">솔루션 자세히 보기</span>
+</button>
+</div>
+</div>
+</section>
+<!-- FeatureSection -->
+<section class="flex flex-col gap-10 px-4 py-16 @container max-w-7xl mx-auto">
+<div class="flex flex-col gap-4 text-center">
+<h2 class="text-3xl font-bold leading-tight tracking-tight @[480px]:text-4xl">모든 로봇을 위한 지능형 솔루션</h2>
+<p class="text-background-dark/70 dark:text-background-light/70 text-base font-normal leading-normal max-w-3xl mx-auto">
+                        우리는 최첨단 AI 기술을 통해 모든 로봇 플랫폼의 가능성을 확장하고, 효율성과 혁신을 주도합니다.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-background-light dark:bg-zinc-800/50 shadow-sm">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="Sleek humanoid robot standing in a modern office environment." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8wruilyXHSEr71211wCNvpg6cPMypgb15R0U5XjnPRA0wz76hKDCLUybcDbM20_KJVyKmFHPFmiGMh0RAV6C_JRJVofitA-52y8FdW_M5Cf5JdCMeJ1KpvuLcpdDVZnFCEYrZjA0JXTg-pEMUw15fJO5fXNNgkmRqx5lBZvhrOQXO9UjIlrZHLblr328taxKql0qpMQ_h6GEklRqU8DHKLlu1K8MFfRZReTACFbVS0PBxB9lgTRNpWVCQl1n4_PQjq1_srO5f0Dw");'></div>
+<div>
+<p class="text-xl font-bold leading-normal">휴머노이드 로봇</p>
+<p class="text-background-dark/70 dark:text-background-light/70 text-base font-normal leading-normal mt-2">자율 주행 및 인간-로봇 상호작용(HRI) 솔루션을 통해 서비스와 협업의 새로운 지평을 엽니다.</p>
+</div>
+<a class="text-primary font-bold text-base mt-2 flex items-center gap-1 group" href="#">자세히 보기 <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-background-light dark:bg-zinc-800/50 shadow-sm">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="Robotic arm operating precisely on a factory assembly line." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBbrWCFZSog59CKL7xefeUIh9dyxbqW3S__ZQqTpEMnuHKV6Dk5qglzmb4kGHlM7ybWdsU2VH0fB3xaT_MO6bMhkqUFq-wZAoKJxjEESvkQGnWTABtr_jLpbfT4pUUpmH4m9I0QmOz-akO3TLYjixgnt4_FygnLySU-SsGLyxTHx7H46GNtlJQcEzR-XtaL2KJnfzXmfAKjjJUQ46QVypGA_QUwVKnTWFRemzpXHoz9Om1kdN4iaJMb0bqAe2N1lijuP7CYanSSKR0");'></div>
+<div>
+<p class="text-xl font-bold leading-normal">산업용 로봇</p>
+<p class="text-background-dark/70 dark:text-background-light/70 text-base font-normal leading-normal mt-2">공정 최적화, 고정밀 비전 검사, 예측 유지보수 기능으로 생산성을 극대화합니다.</p>
+</div>
+<a class="text-primary font-bold text-base mt-2 flex items-center gap-1 group" href="#">자세히 보기 <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-background-light dark:bg-zinc-800/50 shadow-sm">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="A quadruped robot dog navigating a rocky, outdoor terrain." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCr1JfLK2KVkaRwsK27HfBqOE5TpBUDSUJsNDMGzpwOBfwAzHp-mWnNml50Q3K8B7SzIUzhqJUF71jIrJecs9cyxp73qBzIc0MB5h8aUhAcyflC6RBgOd5gkiKXB2PuPWcPPo-AcxSzdq5lJPo17i8xFbnpjTPH3XFsLUZblKlakePfbgcCsum1t-7u-Q0acdnNHiuRQvTtxua0Dbhv15N2zdCZ5JUZp0TvBobIUMj48qkpS3Ss6vitIbY73l-_z0CVLMre2rqWMcM");'></div>
+<div>
+<p class="text-xl font-bold leading-normal">로봇개</p>
+<p class="text-background-dark/70 dark:text-background-light/70 text-base font-normal leading-normal mt-2">험지 탐사, 데이터 수집, 보안 정찰 솔루션으로 인간이 접근하기 어려운 환경의 임무를 수행합니다.</p>
+</div>
+<a class="text-primary font-bold text-base mt-2 flex items-center gap-1 group" href="#">자세히 보기 <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+</div>
+</section>
+<!-- Case Study Section -->
+<section class="py-16">
+<div class="text-center mb-10 px-4">
+<h2 class="text-3xl font-bold leading-tight tracking-tight @[480px]:text-4xl">기술이 현실이 되는 순간</h2>
+<p class="text-background-dark/70 dark:text-background-light/70 text-base font-normal leading-normal max-w-3xl mx-auto mt-4">
+                        다양한 산업 현장에서 LPL의 AI 솔루션이 어떻게 비즈니스를 혁신하고 있는지 확인해보세요.
+                    </p>
+</div>
+<div class="relative w-full overflow-hidden">
+<div class="flex animate-marquee">
+<div class="flex w-full flex-shrink-0 justify-around gap-6">
+<div class="relative w-1/4 flex-shrink-0 rounded-xl overflow-hidden group">
+<img class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A futuristic laboratory where a humanoid robot assists a scientist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP9cUxMJh6eQ_79Fl69ZX_QnJAJHYsa04EzSiM1DBhRe7vaRC1BXME5k-t39fSR-iakwVgYxiKUgvV6vZOG2ChY-XTO-07VZGR5BUsrxMkIcF5wLYZ3C9H-7I3sOLt5xK8R2plmLYzx2syAN31OjN-kv7iaQ_9xwJFaihZOsosxwbTPDSmX2L_dn1ryoAc0JQ_c71eizWtz_61B8cNQcTW5Tyu0VUEXWbo3V5Y_D4PaPpWig3194P0vrkT_5fhm1oUSgt6obGc6wM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 text-white">
+<h3 class="text-lg font-bold">스마트 팩토리 자동화</h3>
+<p class="text-sm opacity-80 mt-1">생산 라인 효율 30% 증대</p>
+</div>
+</div>
+<div class="relative w-1/4 flex-shrink-0 rounded-xl overflow-hidden group">
+<img class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A service robot interacting with customers in a retail store." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAGZN6ofKC9TwCaMOdG33g2al4SUNcR4llrP65uY6Wt9PBKsvuCqoGQGc_Jt-M1K5FtqejxPdRil_vUqQTqSX3jzxZI6D7oyjbBW5egh4x-gi1vh3OtMpmZnAPJdNwEzP-TFGHbfGzp-AwdqLwahr6Yk3_fkvslHuo4T3PZGlR0kNpHdvUNmn25j5oaKBFLYGQwBXv-VjbXFt6KOJlg9ZxSNvoJ_-a4jI2KWmYhEHnh08I7Chh9QnoN5OXiRJPJiPtiT_lswn8Z3c"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 text-white">
+<h3 class="text-lg font-bold">리테일 고객 응대</h3>
+<p class="text-sm opacity-80 mt-1">고객 만족도 25% 향상</p>
+</div>
+</div>
+<div class="relative w-1/4 flex-shrink-0 rounded-xl overflow-hidden group">
+<img class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A quadruped robot inspecting a construction site for safety hazards." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-YiCYEMPnzrVvtQiYGIwzG8EPYzUSxkm8e8IgWNNc8VxG_xAHrqMOnXcXZnw9LeQrQiruFRE-OFJoJGRJiQuUQOjixGNwQrz9rq7bV4Wm97B9AkhcB_6j8MYq38F28m_u4B6_31bQ-d8yOO3d8HUiWIdr337v2NcTaQbXXbjNaBCCYcuviJR0F68CYHMGlE2u5pRa1xFC3QumCfKq3gD7DsVQ8px6scFrp2qubNCAusSrh40TORs8tGRApVaqsp3lhCvJNKf0LnU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 text-white">
+<h3 class="text-lg font-bold">건설 현장 안전 감시</h3>
+<p class="text-sm opacity-80 mt-1">위험 요소 사전 감지</p>
+</div>
+</div>
+<div class="relative w-1/4 flex-shrink-0 rounded-xl overflow-hidden group">
+<img class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-105" data-alt="An industrial robot arm performs delicate welding tasks with high precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBBfq5q_RPavdzT2tx2SuGFuB33XhcEzbgv3m1_E7SPPMOSBi2OnpsFtwGteXWKwE4tuuUlYEdGE77C4FdPh6Viok2v1-QPLIuITR9XSv8pa3AuIdVQuM9gGwDk8mH2UBrwK5hnJsP2x_8N4rOL6qmXk4G7_DEmeFAhlVLTOu0-cWxVFPFja5qix9kXDqaMGNl3OywdoB4AP0yTTDu9RtI1LBbbW4FPQx1BfK2_Rnrtb1o7iSTCEQsoLN6ZyIfLXlm4gn6TDjD20s"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 text-white">
+<h3 class="text-lg font-bold">정밀 용접 공정</h3>
+<p class="text-sm opacity-80 mt-1">불량률 99% 감소</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<style>
+                    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
+                    .animate-marquee { display: flex; animation: marquee 30s linear infinite; }
+                    .animate-marquee:hover { animation-play-state: paused; }
+                    .animate-marquee > div { width: 200%; }
+                    .animate-marquee > div > div { width: 25%; }
+                </style>
+</section>
+<!-- CTA Banner -->
+<section class="px-4 py-20 @container">
+<div class="bg-primary/90 rounded-xl text-center py-16 px-6">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-tight @[480px]:text-4xl">
+                        LPL의 AI 전문가와 함께 당신의 비즈니스 혁신을 시작하세요.
+                    </h2>
+<p class="text-white/80 text-lg mt-4 max-w-2xl mx-auto">
+                        당신의 로봇을 위한 최고의 AI 솔루션, 지금 바로 문의하고 가능성을 현실로 만드세요.
+                    </p>
+<button class="mt-8 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-white dark:bg-background-dark text-primary dark:text-white text-base font-bold leading-normal tracking-wide mx-auto">
+<span class="truncate">프로젝트 상담하기</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-light dark:bg-black">
+<div class="max-w-7xl mx-auto px-4 py-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="md:col-span-1">
+<div class="flex items-center">
+<div class="flex size-8 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">hub</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight ml-2">LPL AI Solutions</h2>
+</div>
+<p class="mt-4 text-sm text-background-dark/60 dark:text-background-light/60">로봇 기술의 미래를 선도하는 AI 파트너.</p>
+</div>
+<div class="md:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-8">
+<div>
+<h4 class="font-bold">솔루션</h4>
+<ul class="mt-4 space-y-2 text-sm text-background-dark/60 dark:text-background-light/60">
+<li><a class="hover:text-primary" href="#">휴머노이드 로봇</a></li>
+<li><a class="hover:text-primary" href="#">산업용 로봇</a></li>
+<li><a class="hover:text-primary" href="#">로봇개</a></li>
+<li><a class="hover:text-primary" href="#">맞춤형 개발</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold">회사</h4>
+<ul class="mt-4 space-y-2 text-sm text-background-dark/60 dark:text-background-light/60">
+<li><a class="hover:text-primary" href="#">회사 소개</a></li>
+<li><a class="hover:text-primary" href="#">채용 정보</a></li>
+<li><a class="hover:text-primary" href="#">블로그</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold">문의</h4>
+<ul class="mt-4 space-y-2 text-sm text-background-dark/60 dark:text-background-light/60">
+<li><a class="hover:text-primary" href="#">문의하기</a></li>
+<li><a class="hover:text-primary" href="#">파트너십</a></li>
+<li><a class="hover:text-primary" href="#">FAQ</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mt-12 border-t border-background-dark/10 dark:border-background-light/10 pt-8 text-center text-sm text-background-dark/60 dark:text-background-light/60">
+<p>© 2024 LPL AI Solutions. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
